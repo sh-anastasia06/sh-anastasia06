@@ -1,4 +1,4 @@
-## Hi 👋! My name is Anastasia Shkundich
+## Hi 👋! My name is Anastasia
 
 🎓 **Automation Engineering student** 
 🛠️ Focused on Java Backend development, clean architecture, and networking fundamentals.
