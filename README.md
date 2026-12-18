@@ -1,6 +1,5 @@
 ## Hi 👋! My name is Anastasia
 
-🎓 **Automation Engineering student** 
 🛠️ Focused on Java Backend development, clean architecture, and networking fundamentals.
 
 ---
@@ -8,8 +7,8 @@
 ### 🛠 Tech Stack
 
 - **Backend Development:** Java, Spring Boot (Security, Web, Data JPA), Lombok, HikariCP
-- **Databases & Tools:** PostgreSQL, Keycloak, Docker, Docker Compose, Postman
-- **Networking:** Cisco CCNA 1 Certified | Currently pursuing Cisco CCNA 2
+- **Databases & Tools:** PostgreSQL, MongoDB, Redis, Keycloak, Docker, Docker Compose, Postman
+- **Networking:** Cisco CCNA 1, 2 Certified
 - **Frontend Basics:** HTML5 (Semantic HTML, BEM), CSS3 (Flexbox, Grid), JavaScript, TypeScript
 
 ---
